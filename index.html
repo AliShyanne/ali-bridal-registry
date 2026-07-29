@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Ali's Bridal Shower Invitation</title>
+
+    <link rel="stylesheet" href="./welcome.css">
+</head>
+
+<body>
+
+    <main class="welcome-page">
+
+        <p class="welcome-eyebrow">
+            A Lemon-Sweet Celebration
+        </p>
+
+        <button
+            class="envelope"
+            id="openInvitation"
+            type="button"
+            aria-label="Open Ali's bridal shower invitation"
+        >
+
+            <span class="letter">
+                <span class="letter-symbol">❦</span>
+
+                <span class="letter-title">
+                    Give Something Sweet
+                </span>
+
+                <span class="letter-date">
+                    September 26, 2026
+                </span>
+            </span>
+
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+
+        </button>
+
+        <p class="open-prompt">
+           Open With Love
+        </p>
+
+    </main>
+
+    <script>
+        const invitation = document.querySelector("#openInvitation");
+
+        invitation.addEventListener("click", () => {
+            invitation.classList.add("is-open");
+
+            window.setTimeout(() => {
+                window.location.href =
+                    "./ali-bridal-shower-registry.html";
+            }, 1100);
+        });
+    </script>
+
+</body>
+</html>
