@@ -21,7 +21,7 @@ body {
             rgba(255,250,240,.45),
             rgba(255,250,240,.45)
         ),
-        url("./images/amalfi-image.png");
+        url("./images/amalfi-image.PNG");
 
     background-size: cover;
     background-position: center;
